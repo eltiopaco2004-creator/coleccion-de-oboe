@@ -42,7 +42,7 @@
   }
   a{color:var(--accent-ink)}
   .wrap{
-    max-width:780px;
+    max-width:1200px;
     margin:0 auto;
     padding:28px 18px 56px;
   }
@@ -89,8 +89,8 @@
     list-style:none;
     margin:0;
     padding:0;
-    display:flex;
-    flex-direction:column;
+    display:grid;
+    grid-template-columns:1fr;
     gap:22px;
     margin-top:22px;
   }
@@ -215,7 +215,7 @@
     *{transition:none !important}
   }
   .yt-link{transition:background .15s ease, color .15s ease}
-</style>
+@media(min-width:640px){.list{grid-template-columns:repeat(2,1fr)}} @media(min-width:1024px){.list{grid-template-columns:repeat(3,1fr)}} </style>
 </head>
 <body>
 <div class="wrap">
