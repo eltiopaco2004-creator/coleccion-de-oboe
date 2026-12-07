@@ -89,12 +89,14 @@
     list-style:none;
     margin:0;
     padding:0;
-    display:grid;
-    grid-template-columns:1fr;
+    display:flex;
+    flex-wrap:wrap;
     gap:22px;
+    justify-content:center;
     margin-top:22px;
   }
   .item{
+    flex:0 1 100%;
     background:var(--surface);
     border:1px solid var(--line);
     border-radius:14px;
@@ -215,7 +217,7 @@
     *{transition:none !important}
   }
   .yt-link{transition:background .15s ease, color .15s ease}
-@media(min-width:640px){.list{grid-template-columns:repeat(2,1fr)}} @media(min-width:1024px){.list{grid-template-columns:repeat(3,1fr)}} </style>
+@media(min-width:640px){.item{flex-basis:calc((100% - 22px)/2)}} @media(min-width:1024px){.item{flex-basis:calc((100% - 44px)/3)}} </style>
 </head>
 <body>
 <div class="wrap">
